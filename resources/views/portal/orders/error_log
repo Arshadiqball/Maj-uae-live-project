@@ -1,0 +1,82 @@
+[17-Mar-2025 22:50:40 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[17-Mar-2025 22:50:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php:86
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[20-Mar-2025 22:25:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53
+[24-Mar-2025 00:35:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php on line 53
+[26-Mar-2025 11:24:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php on line 53
+[26-Mar-2025 19:39:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53
+[26-Mar-2025 19:49:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53
+[26-Mar-2025 20:48:32 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[26-Mar-2025 20:48:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php:86
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[28-Mar-2025 13:09:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53
+[29-Mar-2025 17:03:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php on line 53
+[30-Mar-2025 21:52:20 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[30-Mar-2025 21:52:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php:86
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[05-Apr-2025 04:52:17 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[05-Apr-2025 04:52:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php:86
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[05-Apr-2025 08:42:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php on line 53
+[05-Apr-2025 20:54:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53
+[09-Apr-2025 02:15:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53
+[09-Apr-2025 04:50:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php on line 53
+[09-Apr-2025 05:50:47 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[09-Apr-2025 05:50:47 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php:86
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[15-Apr-2025 09:13:40 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[15-Apr-2025 09:13:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php:86
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/list.blade.php on line 86
+[15-Apr-2025 17:16:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details_edit.blade.php on line 53
+[15-Apr-2025 19:57:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/orders/details.blade.php on line 53

@@ -1,0 +1,213 @@
+[20-Mar-2025 09:33:50 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/search_form.blade.php on line 52
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[20-Mar-2025 18:44:56 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[20-Mar-2025 18:44:56 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[23-Mar-2025 21:06:58 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/category_attribute_ajax_list.blade.php on line 26
+[24-Mar-2025 00:35:09 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[24-Mar-2025 00:35:09 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[24-Mar-2025 00:35:09 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[26-Mar-2025 14:50:52 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[26-Mar-2025 14:50:52 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[27-Mar-2025 02:00:33 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[27-Mar-2025 02:00:33 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[27-Mar-2025 04:11:52 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[27-Mar-2025 04:11:52 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[27-Mar-2025 04:11:52 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[27-Mar-2025 09:42:56 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/search_form.blade.php on line 52
+[27-Mar-2025 11:08:26 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[27-Mar-2025 11:08:26 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[27-Mar-2025 11:08:26 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[27-Mar-2025 11:08:26 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[27-Mar-2025 11:08:26 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[27-Mar-2025 11:08:26 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[27-Mar-2025 11:08:26 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[27-Mar-2025 11:38:23 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[27-Mar-2025 11:38:23 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[27-Mar-2025 18:49:07 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[27-Mar-2025 18:49:07 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[27-Mar-2025 19:26:07 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[27-Mar-2025 19:26:07 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[27-Mar-2025 20:39:49 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[27-Mar-2025 20:39:49 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[27-Mar-2025 20:39:49 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[27-Mar-2025 22:46:10 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/category_attribute_ajax_list.blade.php on line 26
+[30-Mar-2025 19:00:00 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/search_form.blade.php on line 52
+[30-Mar-2025 23:30:20 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[30-Mar-2025 23:30:20 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[30-Mar-2025 23:30:20 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[30-Mar-2025 23:30:20 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[30-Mar-2025 23:30:20 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[30-Mar-2025 23:30:20 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[30-Mar-2025 23:30:20 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[31-Mar-2025 03:53:35 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/category_attribute_ajax_list.blade.php on line 26
+[02-Apr-2025 01:59:06 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[02-Apr-2025 01:59:06 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[05-Apr-2025 03:22:02 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[05-Apr-2025 03:22:02 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[05-Apr-2025 04:41:09 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[05-Apr-2025 04:41:09 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[05-Apr-2025 04:41:09 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[05-Apr-2025 12:12:08 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/search_form.blade.php on line 52
+[05-Apr-2025 16:47:34 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[05-Apr-2025 16:47:34 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[05-Apr-2025 17:54:18 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[05-Apr-2025 17:54:18 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[05-Apr-2025 17:54:18 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[05-Apr-2025 17:54:18 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[05-Apr-2025 17:54:18 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[05-Apr-2025 17:54:18 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[05-Apr-2025 17:54:18 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[05-Apr-2025 20:52:52 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/category_attribute_ajax_list.blade.php on line 26
+[06-Apr-2025 04:54:28 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[06-Apr-2025 04:54:28 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[06-Apr-2025 04:54:28 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[06-Apr-2025 04:54:29 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[06-Apr-2025 04:54:29 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[06-Apr-2025 04:54:29 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[06-Apr-2025 04:54:29 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 04:54:29 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 04:54:29 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 04:54:29 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 04:54:31 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[06-Apr-2025 04:54:31 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[06-Apr-2025 04:54:33 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[06-Apr-2025 04:54:33 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[06-Apr-2025 12:20:46 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[06-Apr-2025 12:20:46 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[06-Apr-2025 13:55:25 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/search_form.blade.php on line 52
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[06-Apr-2025 14:20:07 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[06-Apr-2025 14:20:07 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[06-Apr-2025 14:41:50 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[06-Apr-2025 14:41:50 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[06-Apr-2025 14:41:50 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[06-Apr-2025 14:41:50 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 14:41:50 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 14:41:50 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 14:41:50 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[06-Apr-2025 16:41:04 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/category_attribute_ajax_list.blade.php on line 26
+[07-Apr-2025 01:17:02 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[07-Apr-2025 01:17:02 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[07-Apr-2025 01:17:02 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[11-Apr-2025 15:41:57 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[11-Apr-2025 15:41:57 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[11-Apr-2025 15:41:57 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[11-Apr-2025 15:41:57 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[11-Apr-2025 15:41:57 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[11-Apr-2025 15:41:57 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[11-Apr-2025 15:41:57 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[17-Apr-2025 02:32:15 UTC] PHP Warning:  Undefined variable $combinations in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[17-Apr-2025 02:32:15 UTC] PHP Fatal error:  Uncaught TypeError: count(): Argument #1 ($value) must be of type Countable|array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php:9
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/product_variant_form.blade.php on line 9
+[17-Apr-2025 08:52:55 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/search_form.blade.php on line 52
+[17-Apr-2025 18:15:26 UTC] PHP Warning:  Undefined variable $id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 129
+[17-Apr-2025 18:15:26 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 136
+[17-Apr-2025 18:15:26 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/add_to_product.blade.php on line 137
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $input_index in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $t_variant_allow_backorder in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 60
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $default_attribute_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 91
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $product in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Attempt to read property "image" on null in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[17-Apr-2025 21:24:19 UTC] PHP Deprecated:  explode(): Passing null to parameter #2 ($string) of type string is deprecated in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 110
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 114
+[17-Apr-2025 21:24:19 UTC] PHP Warning:  Undefined variable $readonly in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/simple_inventory.blade.php on line 119
+[17-Apr-2025 21:35:29 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 21
+[17-Apr-2025 21:35:29 UTC] PHP Warning:  Undefined variable $product_type in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 22
+[17-Apr-2025 21:35:29 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 61
+[17-Apr-2025 21:35:29 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[17-Apr-2025 21:35:29 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[17-Apr-2025 21:35:29 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[17-Apr-2025 21:35:29 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php:112
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php(112): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/create.blade.php on line 112
+[17-Apr-2025 22:16:58 UTC] PHP Fatal error:  'continue' not in the 'loop' or 'switch' context in /home/dxbitprojects/public_html/maj/resources/views/store_manager/product/category_attribute_ajax_list.blade.php on line 26

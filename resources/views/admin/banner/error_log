@@ -1,0 +1,291 @@
+[22-Mar-2025 23:35:13 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[22-Mar-2025 23:35:13 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[22-Mar-2025 23:35:13 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[22-Mar-2025 23:35:13 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[22-Mar-2025 23:35:13 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[22-Mar-2025 23:35:13 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[22-Mar-2025 23:35:13 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[23-Mar-2025 00:14:53 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[23-Mar-2025 00:14:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[26-Mar-2025 05:08:12 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[26-Mar-2025 05:08:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[26-Mar-2025 06:23:30 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[26-Mar-2025 06:23:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 09:39:53 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 09:39:53 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 13:12:58 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[26-Mar-2025 13:12:58 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[26-Mar-2025 13:12:58 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[26-Mar-2025 13:12:58 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[26-Mar-2025 13:12:58 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[26-Mar-2025 13:12:58 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[26-Mar-2025 13:12:58 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 13:49:43 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[26-Mar-2025 13:49:43 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[27-Mar-2025 00:49:58 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[27-Mar-2025 00:49:58 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[27-Mar-2025 00:49:58 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[27-Mar-2025 00:49:58 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[29-Mar-2025 11:25:02 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[29-Mar-2025 11:25:02 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[29-Mar-2025 11:25:02 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[29-Mar-2025 11:25:02 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[01-Apr-2025 00:42:22 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[01-Apr-2025 00:42:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[01-Apr-2025 10:17:46 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[01-Apr-2025 10:17:46 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[01-Apr-2025 16:26:16 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[01-Apr-2025 16:26:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[01-Apr-2025 22:34:31 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[01-Apr-2025 22:34:31 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[01-Apr-2025 22:34:31 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[01-Apr-2025 22:34:31 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[03-Apr-2025 17:26:55 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[03-Apr-2025 17:26:55 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[03-Apr-2025 17:26:55 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[03-Apr-2025 17:26:55 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[03-Apr-2025 17:26:55 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[03-Apr-2025 17:26:55 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[03-Apr-2025 17:26:55 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[04-Apr-2025 23:59:26 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[04-Apr-2025 23:59:26 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[05-Apr-2025 05:19:30 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[05-Apr-2025 05:19:30 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[05-Apr-2025 07:48:39 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[05-Apr-2025 07:48:39 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[05-Apr-2025 07:48:39 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[05-Apr-2025 07:48:39 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 07:48:39 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 07:48:39 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 07:48:39 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 10:52:18 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[05-Apr-2025 10:52:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[05-Apr-2025 11:57:15 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[05-Apr-2025 11:57:15 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[05-Apr-2025 11:57:15 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[05-Apr-2025 11:57:15 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 11:57:15 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 11:57:15 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 11:57:15 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[05-Apr-2025 13:11:28 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[05-Apr-2025 13:11:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[05-Apr-2025 21:31:20 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[05-Apr-2025 21:31:20 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[05-Apr-2025 21:31:20 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[05-Apr-2025 21:31:20 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[06-Apr-2025 04:50:46 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[06-Apr-2025 04:50:46 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[06-Apr-2025 04:50:46 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[06-Apr-2025 04:50:46 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[06-Apr-2025 04:50:46 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[06-Apr-2025 04:50:46 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[06-Apr-2025 04:50:46 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[06-Apr-2025 04:50:48 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[06-Apr-2025 04:50:48 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[06-Apr-2025 04:50:49 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[06-Apr-2025 04:50:49 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[06-Apr-2025 04:50:49 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[06-Apr-2025 04:50:49 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[06-Apr-2025 04:50:50 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[06-Apr-2025 04:50:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[06-Apr-2025 04:50:51 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[06-Apr-2025 04:50:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[08-Apr-2025 15:41:26 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[08-Apr-2025 15:41:26 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[08-Apr-2025 18:32:09 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[08-Apr-2025 18:32:09 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[08-Apr-2025 18:32:09 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[08-Apr-2025 18:32:09 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[08-Apr-2025 23:30:00 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[08-Apr-2025 23:30:00 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[08-Apr-2025 23:30:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[08-Apr-2025 23:30:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[08-Apr-2025 23:30:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[08-Apr-2025 23:30:00 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[08-Apr-2025 23:30:00 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[09-Apr-2025 00:08:37 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[09-Apr-2025 00:08:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[09-Apr-2025 04:22:13 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[09-Apr-2025 04:22:13 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 94
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 95
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 112
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 158
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[17-Apr-2025 09:09:09 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[17-Apr-2025 09:09:09 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php:209
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php(209): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit.blade.php on line 209
+[17-Apr-2025 12:33:12 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[17-Apr-2025 12:33:12 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 38
+[17-Apr-2025 12:33:12 UTC] PHP Warning:  Undefined variable $banner in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[17-Apr-2025 12:33:12 UTC] PHP Warning:  Attempt to read property "active" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/edit_web_banner.blade.php on line 39
+[17-Apr-2025 17:03:37 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[17-Apr-2025 17:03:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php:42
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/web_banner.blade.php on line 42
+[17-Apr-2025 22:02:58 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[17-Apr-2025 22:02:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php:62
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/list.blade.php on line 62
+[17-Apr-2025 23:42:31 UTC] PHP Warning:  Undefined variable $value in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[17-Apr-2025 23:42:31 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 109
+[17-Apr-2025 23:42:31 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 148
+[17-Apr-2025 23:42:31 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[17-Apr-2025 23:42:31 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[17-Apr-2025 23:42:31 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199
+[17-Apr-2025 23:42:31 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php:199
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php(199): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/banner/create.blade.php on line 199

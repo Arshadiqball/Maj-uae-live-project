@@ -1,0 +1,244 @@
+[26-Mar-2025 04:56:15 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[26-Mar-2025 04:56:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[26-Mar-2025 07:55:50 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[26-Mar-2025 07:55:50 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[26-Mar-2025 10:48:52 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[26-Mar-2025 10:48:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[26-Mar-2025 15:06:15 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[26-Mar-2025 15:06:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[26-Mar-2025 21:10:00 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[26-Mar-2025 21:10:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[26-Mar-2025 22:07:25 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[26-Mar-2025 22:07:25 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[26-Mar-2025 22:50:43 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[26-Mar-2025 22:50:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[27-Mar-2025 00:55:10 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[27-Mar-2025 00:55:10 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[27-Mar-2025 20:26:57 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[27-Mar-2025 20:26:57 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[28-Mar-2025 07:13:38 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[28-Mar-2025 07:13:38 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[28-Mar-2025 14:24:00 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[28-Mar-2025 14:24:00 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[29-Mar-2025 08:39:24 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[29-Mar-2025 08:39:24 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[29-Mar-2025 23:48:32 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[29-Mar-2025 23:48:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[30-Mar-2025 09:13:27 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[30-Mar-2025 09:13:27 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[31-Mar-2025 18:26:52 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[31-Mar-2025 18:26:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[01-Apr-2025 04:28:01 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[01-Apr-2025 04:28:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[02-Apr-2025 08:05:05 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[02-Apr-2025 08:05:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[03-Apr-2025 21:01:13 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[03-Apr-2025 21:01:13 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[03-Apr-2025 21:09:42 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[03-Apr-2025 21:09:42 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[03-Apr-2025 21:13:41 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[03-Apr-2025 21:13:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[03-Apr-2025 21:30:07 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[03-Apr-2025 21:30:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[05-Apr-2025 02:22:38 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[05-Apr-2025 02:22:38 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[05-Apr-2025 02:38:04 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[05-Apr-2025 02:38:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[05-Apr-2025 03:15:10 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[05-Apr-2025 03:15:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[05-Apr-2025 07:32:54 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[05-Apr-2025 07:32:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[05-Apr-2025 09:47:23 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[05-Apr-2025 09:47:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[05-Apr-2025 11:57:49 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[05-Apr-2025 11:57:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[05-Apr-2025 17:43:17 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[05-Apr-2025 17:43:17 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[05-Apr-2025 19:37:53 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[05-Apr-2025 19:37:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[06-Apr-2025 04:52:11 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[06-Apr-2025 04:52:11 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[06-Apr-2025 04:52:12 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[06-Apr-2025 04:52:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[06-Apr-2025 04:52:15 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[06-Apr-2025 04:52:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[06-Apr-2025 04:52:16 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[06-Apr-2025 04:52:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[06-Apr-2025 04:52:18 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[06-Apr-2025 04:52:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[06-Apr-2025 04:52:19 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[06-Apr-2025 04:52:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[06-Apr-2025 04:52:20 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[06-Apr-2025 04:52:20 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[08-Apr-2025 15:11:35 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[08-Apr-2025 15:11:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[08-Apr-2025 17:23:48 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[08-Apr-2025 17:23:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[08-Apr-2025 17:31:56 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[08-Apr-2025 17:31:56 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[08-Apr-2025 18:33:23 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[08-Apr-2025 18:33:23 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[08-Apr-2025 22:46:07 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[08-Apr-2025 22:46:07 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[09-Apr-2025 01:22:51 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[09-Apr-2025 01:22:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[09-Apr-2025 05:19:57 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[09-Apr-2025 05:19:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[10-Apr-2025 02:33:48 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[10-Apr-2025 02:33:48 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[10-Apr-2025 06:41:36 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[10-Apr-2025 06:41:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[17-Apr-2025 05:54:48 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[17-Apr-2025 05:54:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php:70
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request_services.blade.php on line 70
+[17-Apr-2025 08:50:01 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[17-Apr-2025 08:50:01 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/refund_request.blade.php on line 71
+[17-Apr-2025 09:52:56 UTC] PHP Warning:  Undefined variable $item in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[17-Apr-2025 09:52:56 UTC] PHP Warning:  Attempt to read property "order_no" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission.blade.php on line 96
+[17-Apr-2025 11:25:51 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[17-Apr-2025 11:25:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php:96
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/commission_service.blade.php on line 96
+[17-Apr-2025 13:32:12 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[17-Apr-2025 13:32:12 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php:57
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/customer_list.blade.php on line 57
+[17-Apr-2025 17:10:04 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[17-Apr-2025 17:10:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php:85
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/orders.blade.php on line 85
+[18-Apr-2025 03:13:10 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[18-Apr-2025 03:13:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[19-Apr-2025 05:34:02 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79
+[19-Apr-2025 05:34:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php:79
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/reports/service_request_list.blade.php on line 79

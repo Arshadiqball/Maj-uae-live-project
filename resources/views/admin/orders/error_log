@@ -1,0 +1,101 @@
+[23-Mar-2025 22:44:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[26-Mar-2025 00:50:15 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[26-Mar-2025 00:50:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[26-Mar-2025 10:40:57 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[26-Mar-2025 10:40:57 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[26-Mar-2025 12:15:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[26-Mar-2025 13:01:58 UTC] PHP Parse error:  Unmatched ')' in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details_edit.blade.php on line 68
+[26-Mar-2025 17:14:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[26-Mar-2025 19:32:34 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[26-Mar-2025 19:32:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[27-Mar-2025 02:58:57 UTC] PHP Parse error:  Unmatched ')' in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details_edit.blade.php on line 68
+[30-Mar-2025 12:18:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[01-Apr-2025 19:49:57 UTC] PHP Parse error:  Unmatched ')' in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details_edit.blade.php on line 68
+[03-Apr-2025 17:27:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[04-Apr-2025 00:07:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[05-Apr-2025 10:35:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[05-Apr-2025 18:50:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[05-Apr-2025 19:37:54 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[05-Apr-2025 19:37:54 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[05-Apr-2025 19:47:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[05-Apr-2025 20:30:52 UTC] PHP Parse error:  Unmatched ')' in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details_edit.blade.php on line 68
+[06-Apr-2025 04:51:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[06-Apr-2025 04:51:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[06-Apr-2025 04:51:18 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[06-Apr-2025 04:51:18 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[09-Apr-2025 02:54:01 UTC] PHP Parse error:  Unmatched ')' in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details_edit.blade.php on line 68
+[09-Apr-2025 03:08:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[09-Apr-2025 07:08:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[09-Apr-2025 08:06:53 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[09-Apr-2025 08:06:53 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[17-Apr-2025 03:34:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade - Copy.php on line 53
+[17-Apr-2025 12:06:05 UTC] PHP Parse error:  Unmatched ')' in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details_edit.blade.php on line 68
+[17-Apr-2025 20:36:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php:66
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/details.blade.php on line 66
+[17-Apr-2025 22:00:32 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101
+[17-Apr-2025 22:00:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php:101
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/orders/list.blade.php on line 101

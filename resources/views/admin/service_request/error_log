@@ -1,0 +1,168 @@
+[20-Mar-2025 09:05:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[20-Mar-2025 09:08:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[26-Mar-2025 03:38:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[26-Mar-2025 03:38:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[26-Mar-2025 03:38:30 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[26-Mar-2025 03:38:30 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[26-Mar-2025 03:38:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[26-Mar-2025 05:59:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[26-Mar-2025 07:42:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[26-Mar-2025 09:06:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[26-Mar-2025 11:15:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[27-Mar-2025 02:07:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[31-Mar-2025 07:04:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[31-Mar-2025 07:49:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[31-Mar-2025 18:58:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[31-Mar-2025 18:58:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[31-Mar-2025 18:58:02 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[31-Mar-2025 18:58:02 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[31-Mar-2025 18:58:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[02-Apr-2025 06:03:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[02-Apr-2025 06:03:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[02-Apr-2025 06:03:49 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[02-Apr-2025 06:03:49 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[02-Apr-2025 06:03:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[03-Apr-2025 02:38:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[05-Apr-2025 05:44:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[05-Apr-2025 14:48:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[05-Apr-2025 14:48:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[05-Apr-2025 14:48:08 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[05-Apr-2025 14:48:08 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[05-Apr-2025 14:48:08 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[05-Apr-2025 15:05:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[05-Apr-2025 19:31:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[06-Apr-2025 04:52:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[06-Apr-2025 04:52:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[06-Apr-2025 04:52:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[06-Apr-2025 04:52:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[06-Apr-2025 04:52:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[06-Apr-2025 04:52:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[06-Apr-2025 04:52:52 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[06-Apr-2025 04:52:52 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[08-Apr-2025 19:40:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[09-Apr-2025 01:08:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[09-Apr-2025 02:27:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[09-Apr-2025 02:27:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[09-Apr-2025 02:27:31 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[09-Apr-2025 02:27:31 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[09-Apr-2025 02:27:31 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[09-Apr-2025 04:54:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[09-Apr-2025 06:47:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[09-Apr-2025 07:11:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[11-Apr-2025 20:28:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[11-Apr-2025 21:18:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[11-Apr-2025 21:18:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[11-Apr-2025 21:18:58 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[11-Apr-2025 21:18:58 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[11-Apr-2025 21:18:58 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[12-Apr-2025 09:18:22 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53
+[17-Apr-2025 08:06:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 4
+[17-Apr-2025 08:06:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 5
+[17-Apr-2025 08:06:03 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:1) in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 6
+[17-Apr-2025 08:06:03 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[17-Apr-2025 08:06:03 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php:112
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/list.blade.php on line 112
+[17-Apr-2025 11:11:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade - Copy.php on line 53
+[17-Apr-2025 11:12:35 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details.blade.php on line 32
+[17-Apr-2025 13:58:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php:53
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/service_request/details_edit.blade.php on line 53

@@ -1,0 +1,32 @@
+[21-Mar-2025 17:14:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[22-Mar-2025 23:49:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[25-Mar-2025 13:05:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[25-Mar-2025 17:18:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[01-Apr-2025 09:01:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[03-Apr-2025 05:19:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[04-Apr-2025 19:56:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72
+[17-Apr-2025 19:03:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php:72
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/email_templates/order_success.blade.php on line 72

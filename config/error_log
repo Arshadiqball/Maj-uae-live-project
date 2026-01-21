@@ -1,0 +1,712 @@
+[20-Mar-2025 00:14:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[20-Mar-2025 00:30:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[20-Mar-2025 04:33:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[20-Mar-2025 04:34:08 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[20-Mar-2025 04:35:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[20-Mar-2025 04:35:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[20-Mar-2025 04:35:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[20-Mar-2025 04:36:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[20-Mar-2025 04:36:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[20-Mar-2025 04:42:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[20-Mar-2025 04:43:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[20-Mar-2025 04:44:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[20-Mar-2025 04:45:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[20-Mar-2025 04:45:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[20-Mar-2025 04:46:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[20-Mar-2025 04:46:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[20-Mar-2025 05:56:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[20-Mar-2025 06:18:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[20-Mar-2025 06:33:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[20-Mar-2025 07:35:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[20-Mar-2025 07:35:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[20-Mar-2025 07:36:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[20-Mar-2025 07:36:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[20-Mar-2025 08:11:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[20-Mar-2025 08:35:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[20-Mar-2025 08:37:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[20-Mar-2025 10:55:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[20-Mar-2025 11:11:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[20-Mar-2025 13:10:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[20-Mar-2025 14:27:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[20-Mar-2025 15:19:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[20-Mar-2025 16:37:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[20-Mar-2025 19:24:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[20-Mar-2025 19:24:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[20-Mar-2025 19:50:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[23-Mar-2025 05:14:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[23-Mar-2025 07:02:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[23-Mar-2025 08:15:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[23-Mar-2025 09:40:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[23-Mar-2025 14:16:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[23-Mar-2025 15:21:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[23-Mar-2025 16:40:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[23-Mar-2025 17:50:57 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[23-Mar-2025 18:09:14 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[23-Mar-2025 19:25:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[23-Mar-2025 21:15:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[23-Mar-2025 22:47:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[23-Mar-2025 23:13:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[23-Mar-2025 23:47:37 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[24-Mar-2025 00:00:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[24-Mar-2025 01:13:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[26-Mar-2025 08:27:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[26-Mar-2025 08:42:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[26-Mar-2025 08:42:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[26-Mar-2025 08:43:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[26-Mar-2025 08:43:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[28-Mar-2025 08:24:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[28-Mar-2025 08:24:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[28-Mar-2025 08:33:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[28-Mar-2025 08:50:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[28-Mar-2025 09:09:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[28-Mar-2025 09:24:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[28-Mar-2025 10:15:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[28-Mar-2025 11:10:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[28-Mar-2025 15:12:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[28-Mar-2025 16:25:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[28-Mar-2025 16:29:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[28-Mar-2025 19:55:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[28-Mar-2025 19:58:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[28-Mar-2025 20:31:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[28-Mar-2025 22:06:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[28-Mar-2025 22:21:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[31-Mar-2025 21:31:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[31-Mar-2025 21:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[31-Mar-2025 21:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[31-Mar-2025 21:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[31-Mar-2025 21:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[31-Mar-2025 21:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[31-Mar-2025 21:31:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[31-Mar-2025 21:31:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[01-Apr-2025 13:40:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[01-Apr-2025 13:41:23 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[01-Apr-2025 13:42:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[01-Apr-2025 13:42:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[01-Apr-2025 13:43:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[01-Apr-2025 13:43:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[01-Apr-2025 13:43:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[01-Apr-2025 13:52:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[01-Apr-2025 13:53:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[01-Apr-2025 13:54:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[01-Apr-2025 13:54:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[01-Apr-2025 13:55:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[01-Apr-2025 13:55:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[01-Apr-2025 13:55:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[02-Apr-2025 02:33:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[02-Apr-2025 03:23:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[02-Apr-2025 04:43:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[02-Apr-2025 04:58:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[02-Apr-2025 05:55:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[02-Apr-2025 06:29:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[02-Apr-2025 07:21:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[02-Apr-2025 08:16:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[02-Apr-2025 09:21:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[02-Apr-2025 10:14:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[02-Apr-2025 11:03:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[02-Apr-2025 11:45:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[02-Apr-2025 14:34:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[02-Apr-2025 14:34:43 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[02-Apr-2025 18:11:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[02-Apr-2025 20:38:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[07-Apr-2025 20:04:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[07-Apr-2025 20:19:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[08-Apr-2025 03:28:24 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[08-Apr-2025 03:28:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[08-Apr-2025 03:28:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[08-Apr-2025 03:29:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[08-Apr-2025 03:39:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[08-Apr-2025 03:39:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[08-Apr-2025 03:40:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[08-Apr-2025 03:40:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[13-Apr-2025 23:43:17 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[13-Apr-2025 23:44:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[13-Apr-2025 23:45:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[13-Apr-2025 23:45:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[13-Apr-2025 23:46:05 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[13-Apr-2025 23:46:20 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[13-Apr-2025 23:46:36 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[13-Apr-2025 23:53:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[13-Apr-2025 23:54:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[13-Apr-2025 23:56:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[13-Apr-2025 23:56:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[13-Apr-2025 23:57:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[13-Apr-2025 23:57:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[13-Apr-2025 23:57:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[15-Apr-2025 03:18:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[15-Apr-2025 03:48:41 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[15-Apr-2025 04:41:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[15-Apr-2025 18:17:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[15-Apr-2025 18:50:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[15-Apr-2025 18:50:52 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[16-Apr-2025 09:04:19 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[16-Apr-2025 10:43:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[16-Apr-2025 15:14:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[17-Apr-2025 01:51:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/mail.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/mail.php on line 16
+[17-Apr-2025 03:53:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[17-Apr-2025 05:38:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function resource_path() in /home/dxbitprojects/public_html/maj/config/view.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/view.php on line 17
+[17-Apr-2025 05:47:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[17-Apr-2025 06:44:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[17-Apr-2025 09:02:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[17-Apr-2025 09:52:56 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[17-Apr-2025 11:48:11 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/global.php:4
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/global.php on line 4
+[17-Apr-2025 12:11:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/firebase.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/firebase.php on line 11
+[17-Apr-2025 12:18:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[17-Apr-2025 13:54:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/session.php:21
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/session.php on line 21
+[17-Apr-2025 15:11:40 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16
+[17-Apr-2025 18:33:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/hashing.php:32
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/hashing.php on line 32
+[17-Apr-2025 20:22:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[17-Apr-2025 20:33:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/websockets.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/websockets.php on line 11
+[17-Apr-2025 21:36:33 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[17-Apr-2025 23:04:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[18-Apr-2025 01:55:02 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/database.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/database.php on line 18
+[18-Apr-2025 03:38:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/queue.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/queue.php on line 16
+[18-Apr-2025 03:51:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[18-Apr-2025 04:05:30 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/services.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/services.php on line 18
+[18-Apr-2025 09:35:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/filesystems.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/filesystems.php on line 16
+[18-Apr-2025 09:48:45 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/sanctum.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/sanctum.php on line 16
+[19-Apr-2025 03:53:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/logging.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/logging.php on line 20
+[19-Apr-2025 04:05:32 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/broadcasting.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/broadcasting.php on line 18
+[19-Apr-2025 04:08:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/cache.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/cache.php on line 18
+[19-Apr-2025 04:09:50 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function env() in /home/dxbitprojects/public_html/maj/config/app.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/config/app.php on line 16

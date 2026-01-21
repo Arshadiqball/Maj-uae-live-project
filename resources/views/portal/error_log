@@ -1,0 +1,32 @@
+[23-Mar-2025 13:35:48 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[25-Mar-2025 15:44:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[25-Mar-2025 19:49:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[01-Apr-2025 23:49:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[04-Apr-2025 11:38:07 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[06-Apr-2025 04:01:16 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[09-Apr-2025 18:47:26 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312
+[16-Apr-2025 14:39:44 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php:312
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/portal/dashboard.blade.php on line 312

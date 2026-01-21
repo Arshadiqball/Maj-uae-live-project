@@ -1,0 +1,528 @@
+[28-Mar-2025 03:19:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php on line 7
+[28-Mar-2025 05:19:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php on line 7
+[28-Mar-2025 05:49:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php on line 7
+[28-Mar-2025 06:59:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php on line 7
+[28-Mar-2025 07:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php on line 7
+[28-Mar-2025 07:27:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php on line 7
+[28-Mar-2025 07:30:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php on line 7
+[28-Mar-2025 07:48:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php on line 7
+[28-Mar-2025 09:10:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php on line 6
+[28-Mar-2025 10:04:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php on line 7
+[28-Mar-2025 10:17:12 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php on line 7
+[28-Mar-2025 10:45:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php on line 7
+[28-Mar-2025 10:53:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php on line 7
+[28-Mar-2025 15:10:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php on line 7
+[28-Mar-2025 15:44:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php on line 7
+[28-Mar-2025 17:38:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php on line 7
+[28-Mar-2025 18:05:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php on line 7
+[28-Mar-2025 18:46:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php on line 7
+[28-Mar-2025 18:56:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php on line 7
+[28-Mar-2025 22:18:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php on line 10
+[28-Mar-2025 23:02:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php on line 7
+[29-Mar-2025 00:45:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php on line 5
+[31-Mar-2025 05:51:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php on line 7
+[31-Mar-2025 10:54:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php on line 7
+[31-Mar-2025 17:17:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php on line 7
+[31-Mar-2025 20:17:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php on line 7
+[31-Mar-2025 22:01:44 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php on line 7
+[01-Apr-2025 02:37:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php on line 5
+[01-Apr-2025 03:31:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php on line 7
+[01-Apr-2025 07:41:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php on line 7
+[01-Apr-2025 13:02:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php on line 7
+[01-Apr-2025 13:33:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php on line 7
+[02-Apr-2025 13:16:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php on line 7
+[02-Apr-2025 20:23:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php on line 7
+[03-Apr-2025 11:23:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php on line 7
+[03-Apr-2025 14:36:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php on line 7
+[03-Apr-2025 22:40:44 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php on line 7
+[04-Apr-2025 03:54:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php on line 7
+[04-Apr-2025 05:07:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php on line 7
+[04-Apr-2025 12:46:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php on line 7
+[04-Apr-2025 16:49:17 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php on line 7
+[05-Apr-2025 04:11:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php on line 7
+[05-Apr-2025 04:59:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php on line 7
+[05-Apr-2025 06:33:20 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php on line 7
+[05-Apr-2025 07:28:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php on line 7
+[05-Apr-2025 07:38:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php on line 6
+[05-Apr-2025 09:38:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php on line 7
+[05-Apr-2025 10:53:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php on line 7
+[05-Apr-2025 11:29:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php on line 7
+[05-Apr-2025 12:10:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php on line 7
+[05-Apr-2025 12:47:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php on line 10
+[05-Apr-2025 14:12:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php on line 7
+[05-Apr-2025 14:40:40 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php on line 7
+[05-Apr-2025 16:47:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php on line 7
+[05-Apr-2025 16:58:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php on line 7
+[05-Apr-2025 17:54:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php on line 7
+[05-Apr-2025 18:37:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php on line 7
+[05-Apr-2025 19:20:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php on line 7
+[05-Apr-2025 19:24:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php on line 7
+[05-Apr-2025 19:40:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php on line 7
+[05-Apr-2025 20:10:28 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php on line 7
+[05-Apr-2025 21:24:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php on line 5
+[05-Apr-2025 22:11:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php on line 7
+[06-Apr-2025 02:14:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php on line 7
+[06-Apr-2025 03:20:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php on line 7
+[06-Apr-2025 05:36:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php on line 7
+[06-Apr-2025 06:22:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php on line 5
+[06-Apr-2025 07:28:48 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php on line 7
+[06-Apr-2025 08:39:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php on line 7
+[06-Apr-2025 09:00:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php on line 6
+[06-Apr-2025 11:47:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php on line 7
+[06-Apr-2025 11:48:39 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php on line 7
+[06-Apr-2025 11:51:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php on line 10
+[06-Apr-2025 12:01:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php on line 7
+[06-Apr-2025 12:50:19 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php on line 7
+[06-Apr-2025 12:52:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php on line 7
+[06-Apr-2025 13:48:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php on line 7
+[06-Apr-2025 14:15:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php on line 7
+[06-Apr-2025 14:28:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php on line 7
+[06-Apr-2025 15:48:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php on line 7
+[06-Apr-2025 18:20:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php on line 7
+[06-Apr-2025 23:18:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php on line 7
+[07-Apr-2025 01:04:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php on line 7
+[07-Apr-2025 02:36:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php on line 7
+[07-Apr-2025 07:16:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php on line 7
+[07-Apr-2025 18:03:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php on line 6
+[07-Apr-2025 19:22:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php on line 7
+[08-Apr-2025 15:52:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php on line 10
+[11-Apr-2025 09:47:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php on line 7
+[11-Apr-2025 13:47:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php on line 7
+[11-Apr-2025 17:11:14 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php on line 7
+[11-Apr-2025 19:00:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php on line 7
+[11-Apr-2025 21:10:56 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php on line 6
+[14-Apr-2025 11:03:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php on line 7
+[14-Apr-2025 14:24:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php on line 7
+[14-Apr-2025 15:36:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php on line 7
+[14-Apr-2025 15:52:05 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php on line 7
+[14-Apr-2025 22:35:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php on line 7
+[17-Apr-2025 10:22:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php on line 7
+[17-Apr-2025 13:19:01 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php on line 7
+[17-Apr-2025 17:44:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php on line 7
+[17-Apr-2025 18:16:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php on line 7
+[17-Apr-2025 18:43:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php on line 7
+[17-Apr-2025 20:50:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php on line 7
+[17-Apr-2025 22:06:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php on line 10
+[17-Apr-2025 22:57:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php on line 7
+[17-Apr-2025 23:59:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php on line 7
+[18-Apr-2025 00:05:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php on line 7
+[18-Apr-2025 01:02:30 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php on line 7
+[18-Apr-2025 02:33:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryListRequest.php on line 7
+[18-Apr-2025 03:12:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php on line 5
+[18-Apr-2025 03:30:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/RegistrationRequest.php on line 7
+[18-Apr-2025 03:31:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/QuotationRequest.php on line 7
+[18-Apr-2025 05:31:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateCartRequest.php on line 7
+[18-Apr-2025 07:17:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/DeleteCartRequest.php on line 7
+[18-Apr-2025 09:09:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PlaceOrderRequest.php on line 7
+[18-Apr-2025 10:14:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/BaseRequest.php on line 10
+[18-Apr-2025 11:02:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/CityRequest.php on line 7
+[18-Apr-2025 11:07:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\FormRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderShowRequest.php on line 7
+[18-Apr-2025 15:03:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php:5
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/UpdateProfileRequest.php on line 5
+[18-Apr-2025 15:45:35 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeEmailRequest.php on line 7
+[18-Apr-2025 16:46:05 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/EnquiryMessageRequest.php on line 7
+[18-Apr-2025 16:47:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/PaymentIntRequest.php on line 7
+[18-Apr-2025 17:32:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderDetailRequest.php on line 7
+[18-Apr-2025 20:00:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/AddToCartRequest.php on line 7
+[18-Apr-2025 20:04:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/LoginRequest.php on line 7
+[18-Apr-2025 20:30:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangeStatusRequest.php on line 7
+[18-Apr-2025 20:44:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OTPRequest.php on line 7
+[18-Apr-2025 20:59:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderChangeStatusRequest.php on line 7
+[18-Apr-2025 21:12:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/TraderHomeRequest.php on line 7
+[18-Apr-2025 22:42:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php:6
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/ChangePasswordRequest.php on line 6
+[18-Apr-2025 22:47:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Requests\Api\BaseRequest" not found in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Requests/Api/OrderListRequest.php on line 7

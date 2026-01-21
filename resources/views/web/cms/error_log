@@ -1,0 +1,16 @@
+[24-Mar-2025 05:30:28 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[24-Mar-2025 05:30:28 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[28-Mar-2025 00:20:30 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[28-Mar-2025 00:20:30 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[05-Apr-2025 04:25:34 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[05-Apr-2025 04:25:34 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[06-Apr-2025 07:21:45 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[06-Apr-2025 07:21:45 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[07-Apr-2025 17:59:00 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[07-Apr-2025 17:59:00 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[08-Apr-2025 23:22:01 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[08-Apr-2025 23:22:01 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[09-Apr-2025 02:30:35 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[09-Apr-2025 02:30:35 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[15-Apr-2025 05:45:52 UTC] PHP Warning:  Undefined variable $page in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181
+[15-Apr-2025 05:45:52 UTC] PHP Warning:  Attempt to read property "desc_en" on null in /home/dxbitprojects/public_html/maj/resources/views/web/cms/page.blade.php on line 181

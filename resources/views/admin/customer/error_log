@@ -1,0 +1,80 @@
+[26-Mar-2025 09:00:29 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[26-Mar-2025 09:00:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[26-Mar-2025 11:54:37 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[26-Mar-2025 11:54:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[31-Mar-2025 07:57:19 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[31-Mar-2025 07:57:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[31-Mar-2025 18:34:22 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[31-Mar-2025 18:34:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[01-Apr-2025 00:31:43 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[01-Apr-2025 00:31:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[03-Apr-2025 13:43:09 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[03-Apr-2025 13:43:09 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[05-Apr-2025 02:31:19 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[05-Apr-2025 02:31:19 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[05-Apr-2025 17:12:41 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[05-Apr-2025 17:12:41 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[05-Apr-2025 19:13:10 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[05-Apr-2025 19:13:10 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[06-Apr-2025 22:50:49 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[06-Apr-2025 22:50:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[06-Apr-2025 22:50:51 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[06-Apr-2025 22:50:51 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[08-Apr-2025 01:44:14 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[08-Apr-2025 01:44:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[08-Apr-2025 23:20:43 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[08-Apr-2025 23:20:43 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[09-Apr-2025 03:06:48 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[09-Apr-2025 03:06:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[17-Apr-2025 17:23:28 UTC] PHP Warning:  Undefined variable $ref_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[17-Apr-2025 17:23:28 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/ref_history.blade.php on line 38
+[17-Apr-2025 17:58:22 UTC] PHP Warning:  Undefined variable $wallet_history in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71
+[17-Apr-2025 17:58:22 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php:71
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/customer/wallet_history.blade.php on line 71

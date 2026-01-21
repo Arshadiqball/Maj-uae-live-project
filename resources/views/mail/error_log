@@ -1,0 +1,64 @@
+[18-Mar-2025 05:47:13 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[23-Mar-2025 20:07:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[24-Mar-2025 02:50:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[24-Mar-2025 18:46:58 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[25-Mar-2025 09:44:49 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[25-Mar-2025 15:30:27 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[25-Mar-2025 21:12:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[01-Apr-2025 23:48:53 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[01-Apr-2025 23:48:54 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[04-Apr-2025 04:08:42 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[04-Apr-2025 16:09:06 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[06-Apr-2025 09:03:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[06-Apr-2025 13:06:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[09-Apr-2025 18:39:28 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78
+[17-Apr-2025 19:18:09 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success.blade.php on line 78
+[17-Apr-2025 19:32:15 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php:78
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/mail/order_success_to_vendor.blade.php on line 78

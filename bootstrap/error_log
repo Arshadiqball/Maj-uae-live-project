@@ -1,0 +1,44 @@
+[18-Mar-2025 07:37:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[19-Mar-2025 06:45:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[20-Mar-2025 08:16:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[24-Mar-2025 00:00:24 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[28-Mar-2025 22:39:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[31-Mar-2025 21:31:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[02-Apr-2025 15:47:31 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[07-Apr-2025 20:07:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[13-Apr-2025 04:47:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[13-Apr-2025 22:20:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14
+[15-Apr-2025 17:59:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Application" not found in /home/dxbitprojects/public_html/maj/bootstrap/app.php:14
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/bootstrap/app.php on line 14

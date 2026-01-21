@@ -1,0 +1,168 @@
+[25-Mar-2025 04:12:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[25-Mar-2025 10:48:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php on line 7
+[25-Mar-2025 10:52:25 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[25-Mar-2025 11:52:22 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php on line 7
+[25-Mar-2025 15:40:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php on line 7
+[25-Mar-2025 16:42:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[25-Mar-2025 16:46:51 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php on line 7
+[25-Mar-2025 16:53:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[25-Mar-2025 17:55:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php on line 7
+[25-Mar-2025 18:57:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php on line 8
+[25-Mar-2025 19:33:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php on line 7
+[26-Mar-2025 01:26:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php on line 8
+[26-Mar-2025 03:42:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php on line 7
+[26-Mar-2025 04:30:46 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php on line 7
+[03-Apr-2025 02:54:23 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[03-Apr-2025 04:09:34 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php on line 7
+[04-Apr-2025 06:13:38 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[04-Apr-2025 07:09:53 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php on line 7
+[04-Apr-2025 09:18:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php on line 8
+[04-Apr-2025 12:39:52 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php on line 7
+[04-Apr-2025 17:01:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php on line 7
+[04-Apr-2025 18:46:35 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[04-Apr-2025 22:06:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php on line 7
+[06-Apr-2025 00:12:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php on line 7
+[06-Apr-2025 00:25:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php on line 7
+[06-Apr-2025 00:36:21 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[06-Apr-2025 04:53:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[06-Apr-2025 05:53:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php on line 8
+[06-Apr-2025 12:53:44 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php on line 7
+[06-Apr-2025 13:27:14 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php on line 8
+[06-Apr-2025 14:32:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php on line 7
+[06-Apr-2025 17:59:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[06-Apr-2025 21:05:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php on line 7
+[17-Apr-2025 03:34:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\PreventRequestsDuringMaintenance" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/PreventRequestsDuringMaintenance.php on line 7
+[17-Apr-2025 07:31:36 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustProxies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustProxies.php on line 8
+[17-Apr-2025 11:15:03 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\VerifyCsrfToken" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/VerifyCsrfToken.php on line 7
+[17-Apr-2025 11:30:07 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Http\Middleware\TrustHosts" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrustHosts.php on line 7
+[17-Apr-2025 14:53:48 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Auth\Middleware\Authenticate" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/Authenticate.php on line 7
+[17-Apr-2025 15:22:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php on line 7
+[17-Apr-2025 19:19:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php on line 7
+[18-Apr-2025 23:44:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Foundation\Http\Middleware\TrimStrings" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/TrimStrings.php on line 7
+[18-Apr-2025 23:53:49 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Cookie\Middleware\EncryptCookies" not found in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Middleware/EncryptCookies.php on line 7

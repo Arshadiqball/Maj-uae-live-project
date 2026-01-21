@@ -1,0 +1,72 @@
+[25-Mar-2025 23:04:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[25-Mar-2025 23:04:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[25-Mar-2025 23:04:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[25-Mar-2025 23:04:00 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[25-Mar-2025 23:04:00 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[26-Mar-2025 23:00:22 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[26-Mar-2025 23:00:22 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[26-Mar-2025 23:00:22 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[26-Mar-2025 23:00:22 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[26-Mar-2025 23:00:22 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[02-Apr-2025 14:39:37 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[02-Apr-2025 14:39:37 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[02-Apr-2025 14:39:37 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[02-Apr-2025 14:39:37 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[02-Apr-2025 14:39:37 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[03-Apr-2025 08:18:53 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[03-Apr-2025 08:18:53 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[03-Apr-2025 08:18:53 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[03-Apr-2025 08:18:53 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[03-Apr-2025 08:18:53 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[05-Apr-2025 18:50:17 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[05-Apr-2025 18:50:17 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[05-Apr-2025 18:50:17 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[05-Apr-2025 18:50:17 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[05-Apr-2025 18:50:17 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[06-Apr-2025 04:52:57 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[06-Apr-2025 04:52:57 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[06-Apr-2025 04:52:57 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[06-Apr-2025 04:52:57 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[06-Apr-2025 04:52:57 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[08-Apr-2025 22:13:48 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[08-Apr-2025 22:13:48 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[08-Apr-2025 22:13:48 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[08-Apr-2025 22:13:48 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[08-Apr-2025 22:13:48 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[15-Apr-2025 23:04:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 83
+[15-Apr-2025 23:04:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[15-Apr-2025 23:04:00 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[15-Apr-2025 23:04:00 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134
+[15-Apr-2025 23:04:00 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php:134
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php(134): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/servicebk27012023/create.blade.php on line 134

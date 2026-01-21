@@ -1,0 +1,20 @@
+[24-Mar-2025 03:35:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php:353
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php on line 353
+[25-Mar-2025 18:10:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php:353
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php on line 353
+[04-Apr-2025 07:01:12 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php:353
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php on line 353
+[06-Apr-2025 01:21:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php:353
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php on line 353
+[16-Apr-2025 18:38:34 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php:353
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/dashboard.blade.php on line 353

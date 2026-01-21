@@ -1,0 +1,36 @@
+[20-Mar-2025 07:20:30 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[20-Mar-2025 18:08:19 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[21-Mar-2025 10:50:04 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[24-Mar-2025 12:21:54 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[25-Mar-2025 14:31:58 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[31-Mar-2025 21:32:29 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[03-Apr-2025 07:26:50 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[03-Apr-2025 14:11:56 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8
+[15-Apr-2025 15:44:48 UTC] PHP Fatal error:  Uncaught Error: Class "Tests\TestCase" not found in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/tests/Feature/ExampleTest.php on line 8

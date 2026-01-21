@@ -1,0 +1,72 @@
+[21-Mar-2025 02:19:50 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[21-Mar-2025 02:19:50 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 02:19:50 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 02:19:50 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 02:19:50 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 03:14:40 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[21-Mar-2025 03:14:40 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 03:14:40 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 03:14:40 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[21-Mar-2025 03:14:40 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:08:25 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[29-Mar-2025 10:08:25 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:08:25 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:08:25 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:08:25 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:10:55 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[29-Mar-2025 10:10:55 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:10:55 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:10:55 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[29-Mar-2025 10:10:55 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[05-Apr-2025 15:34:45 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[05-Apr-2025 15:34:45 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[05-Apr-2025 15:34:45 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[05-Apr-2025 15:34:45 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[05-Apr-2025 15:34:45 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[06-Apr-2025 22:50:21 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[06-Apr-2025 22:50:21 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[06-Apr-2025 22:50:21 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[06-Apr-2025 22:50:21 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[06-Apr-2025 22:50:21 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[08-Apr-2025 20:02:51 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[08-Apr-2025 20:02:51 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[08-Apr-2025 20:02:51 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[08-Apr-2025 20:02:51 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[08-Apr-2025 20:02:51 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[15-Apr-2025 20:37:45 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 86
+[15-Apr-2025 20:37:45 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[15-Apr-2025 20:37:45 UTC] PHP Warning:  Undefined variable $parent_cat_id in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[15-Apr-2025 20:37:45 UTC] PHP Warning:  Undefined variable $category_ids in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137
+[15-Apr-2025 20:37:45 UTC] PHP Fatal error:  Uncaught TypeError: in_array(): Argument #2 ($haystack) must be of type array, null given in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php:137
+Stack trace:
+#0 /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php(137): in_array(NULL, NULL)
+#1 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/coupons_old/create.blade.php on line 137

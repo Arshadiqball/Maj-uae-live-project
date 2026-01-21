@@ -1,0 +1,556 @@
+[25-Mar-2025 22:45:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[27-Mar-2025 04:39:02 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php on line 28
+[27-Mar-2025 05:50:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[27-Mar-2025 07:26:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php on line 17
+[27-Mar-2025 08:36:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php on line 10
+[27-Mar-2025 11:19:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php on line 24
+[27-Mar-2025 11:25:34 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php on line 16
+[27-Mar-2025 12:11:40 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php on line 10
+[27-Mar-2025 12:11:42 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php on line 12
+[27-Mar-2025 12:41:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[27-Mar-2025 13:06:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php on line 38
+[27-Mar-2025 14:10:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php on line 10
+[27-Mar-2025 14:19:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php on line 16
+[27-Mar-2025 15:22:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[27-Mar-2025 16:09:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[27-Mar-2025 17:19:35 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php on line 15
+[27-Mar-2025 17:26:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[27-Mar-2025 18:55:42 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php on line 20
+[27-Mar-2025 19:33:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27
+[27-Mar-2025 21:15:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php on line 12
+[27-Mar-2025 23:23:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php on line 34
+[28-Mar-2025 00:29:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php on line 18
+[28-Mar-2025 00:30:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[28-Mar-2025 10:29:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php on line 20
+[28-Mar-2025 11:13:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php on line 38
+[28-Mar-2025 12:04:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php on line 28
+[28-Mar-2025 14:23:23 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[28-Mar-2025 15:24:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php on line 17
+[28-Mar-2025 15:28:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php on line 12
+[28-Mar-2025 15:53:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php on line 18
+[28-Mar-2025 15:59:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[28-Mar-2025 17:39:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php on line 16
+[28-Mar-2025 21:13:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php on line 34
+[28-Mar-2025 23:47:48 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php on line 24
+[29-Mar-2025 05:34:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php on line 10
+[29-Mar-2025 06:37:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[29-Mar-2025 06:48:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[29-Mar-2025 08:16:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27
+[29-Mar-2025 12:52:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[29-Mar-2025 21:23:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php on line 12
+[29-Mar-2025 23:49:58 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[30-Mar-2025 11:05:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[30-Mar-2025 11:08:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[30-Mar-2025 14:46:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[30-Mar-2025 15:07:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php on line 15
+[30-Mar-2025 16:14:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[30-Mar-2025 16:34:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[31-Mar-2025 04:32:49 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[31-Mar-2025 05:15:00 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27
+[31-Mar-2025 08:25:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php on line 10
+[31-Mar-2025 08:57:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php on line 15
+[31-Mar-2025 15:38:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php on line 24
+[01-Apr-2025 03:09:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php on line 10
+[01-Apr-2025 14:05:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27
+[02-Apr-2025 09:04:39 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php on line 12
+[03-Apr-2025 06:53:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php on line 38
+[03-Apr-2025 08:04:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php on line 34
+[03-Apr-2025 10:06:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php on line 20
+[03-Apr-2025 12:56:50 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[03-Apr-2025 16:14:43 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php on line 10
+[03-Apr-2025 17:32:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php on line 10
+[03-Apr-2025 17:46:53 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[03-Apr-2025 18:06:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php on line 28
+[05-Apr-2025 04:03:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php on line 16
+[05-Apr-2025 05:56:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php on line 12
+[05-Apr-2025 07:26:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[05-Apr-2025 07:37:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php on line 34
+[05-Apr-2025 07:49:48 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[05-Apr-2025 08:46:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php on line 16
+[05-Apr-2025 09:00:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php on line 10
+[05-Apr-2025 09:18:38 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php on line 24
+[05-Apr-2025 09:36:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php on line 18
+[05-Apr-2025 09:48:04 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php on line 10
+[05-Apr-2025 10:05:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php on line 20
+[05-Apr-2025 12:11:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php on line 10
+[05-Apr-2025 12:45:44 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php on line 16
+[05-Apr-2025 14:46:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[05-Apr-2025 14:54:51 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[05-Apr-2025 15:41:01 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php on line 15
+[05-Apr-2025 17:46:28 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[05-Apr-2025 18:37:35 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php on line 28
+[05-Apr-2025 18:40:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php on line 12
+[05-Apr-2025 19:31:22 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php on line 38
+[05-Apr-2025 21:20:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php on line 17
+[05-Apr-2025 22:09:28 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[05-Apr-2025 22:12:16 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27
+[06-Apr-2025 01:19:48 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[06-Apr-2025 01:48:07 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php on line 28
+[06-Apr-2025 02:18:52 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php on line 16
+[06-Apr-2025 03:49:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php on line 16
+[06-Apr-2025 04:50:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php on line 24
+[06-Apr-2025 05:28:39 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php on line 10
+[06-Apr-2025 06:01:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php on line 12
+[06-Apr-2025 06:02:57 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php on line 38
+[06-Apr-2025 07:59:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php on line 10
+[06-Apr-2025 11:43:09 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[06-Apr-2025 12:06:10 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[06-Apr-2025 12:30:11 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[06-Apr-2025 13:34:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[06-Apr-2025 13:43:20 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php on line 18
+[06-Apr-2025 13:56:54 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php on line 12
+[06-Apr-2025 14:13:21 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[06-Apr-2025 14:39:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php on line 17
+[06-Apr-2025 14:48:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php on line 17
+[06-Apr-2025 15:35:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php on line 15
+[06-Apr-2025 16:37:41 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[06-Apr-2025 19:41:46 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php on line 12
+[06-Apr-2025 23:02:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[07-Apr-2025 00:27:39 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php on line 10
+[07-Apr-2025 01:02:47 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27
+[07-Apr-2025 02:48:29 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php on line 34
+[07-Apr-2025 06:32:31 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php on line 20
+[10-Apr-2025 02:38:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php on line 16
+[13-Apr-2025 00:27:08 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php on line 10
+[13-Apr-2025 03:30:36 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php on line 16
+[13-Apr-2025 08:15:45 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[18-Apr-2025 01:46:06 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorLocationController.php on line 17
+[18-Apr-2025 04:23:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductImportExport.php on line 34
+[18-Apr-2025 05:13:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/PrivilegeController.php on line 10
+[18-Apr-2025 05:19:59 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php:20
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/UsersController.php on line 20
+[18-Apr-2025 05:37:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php:34
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ReportController.php on line 34
+[18-Apr-2025 06:00:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/OrderController.php on line 16
+[18-Apr-2025 06:28:37 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/RatingController.php on line 16
+[18-Apr-2025 06:30:42 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CitiesController.php on line 12
+[18-Apr-2025 07:12:35 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php:28
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/VendorsController.php on line 28
+[18-Apr-2025 08:07:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php:24
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServiceRequestController.php on line 24
+[18-Apr-2025 11:07:18 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php on line 18
+[18-Apr-2025 11:19:26 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoreController.php on line 16
+[18-Apr-2025 11:43:19 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductRequestController.php on line 12
+[18-Apr-2025 12:15:13 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DesignationController.php on line 10
+[18-Apr-2025 13:08:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php:13
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ServicesController.php on line 13
+[18-Apr-2025 16:47:32 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StatesController.php on line 11
+[18-Apr-2025 17:14:33 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php:16
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/DashboardController.php on line 16
+[18-Apr-2025 18:26:03 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php:18
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersController.php on line 18
+[18-Apr-2025 19:54:12 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php:15
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/EarningsController.php on line 15
+[18-Apr-2025 19:56:25 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php:38
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/ProductController.php on line 38
+[18-Apr-2025 20:11:27 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php:10
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/StoremanagersTypeController.php on line 10
+[18-Apr-2025 22:02:55 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php:17
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/LoginController.php on line 17
+[18-Apr-2025 23:15:15 UTC] PHP Fatal error:  Uncaught Error: Class "App\Http\Controllers\Controller" not found in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/Http/Controllers/portal/CommissionController.php on line 27

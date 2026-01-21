@@ -1,0 +1,36 @@
+[20-Mar-2025 19:38:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[23-Mar-2025 19:07:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[24-Mar-2025 09:23:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[24-Mar-2025 10:31:16 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[28-Mar-2025 19:09:17 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[31-Mar-2025 21:31:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[02-Apr-2025 06:20:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[13-Apr-2025 11:35:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8
+[16-Apr-2025 19:06:29 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Eloquent\Model" not found in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/app/CategoriesCoupons.php on line 8

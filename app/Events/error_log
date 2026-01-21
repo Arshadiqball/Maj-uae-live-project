@@ -1,0 +1,11 @@
+[17-Mar-2025 08:24:46 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[23-Mar-2025 07:54:22 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[25-Mar-2025 15:11:25 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[25-Mar-2025 17:25:20 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[31-Mar-2025 10:19:09 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[31-Mar-2025 21:33:30 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[03-Apr-2025 11:37:16 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[03-Apr-2025 17:46:43 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[11-Apr-2025 22:10:31 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[15-Apr-2025 13:44:04 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13
+[17-Apr-2025 08:05:59 UTC] PHP Fatal error:  Trait "Illuminate\Foundation\Events\Dispatchable" not found in /home/dxbitprojects/public_html/maj/app/Events/DemoEvent.php on line 13

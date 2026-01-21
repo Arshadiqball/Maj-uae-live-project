@@ -1,0 +1,140 @@
+[18-Mar-2025 15:17:55 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[18-Mar-2025 16:07:47 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[19-Mar-2025 00:15:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[19-Mar-2025 23:29:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[19-Mar-2025 23:47:18 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[21-Mar-2025 14:22:56 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[22-Mar-2025 22:43:09 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[23-Mar-2025 01:07:10 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[23-Mar-2025 02:32:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[23-Mar-2025 08:49:15 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[24-Mar-2025 03:18:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[24-Mar-2025 11:52:20 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[24-Mar-2025 12:56:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[24-Mar-2025 16:26:58 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[24-Mar-2025 19:31:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[31-Mar-2025 07:45:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[31-Mar-2025 21:35:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[31-Mar-2025 21:35:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[31-Mar-2025 21:35:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[31-Mar-2025 21:35:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[02-Apr-2025 07:22:00 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[03-Apr-2025 10:02:43 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[03-Apr-2025 15:57:30 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[03-Apr-2025 16:08:12 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[03-Apr-2025 18:58:39 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[03-Apr-2025 19:37:32 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[08-Apr-2025 13:56:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[08-Apr-2025 22:39:02 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7
+[08-Apr-2025 22:39:04 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[08-Apr-2025 22:39:06 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[08-Apr-2025 22:39:08 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[17-Apr-2025 09:50:57 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/VendorSeeder.php on line 7
+[17-Apr-2025 19:40:28 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/DatabaseSeeder.php on line 7
+[17-Apr-2025 22:41:33 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php:8
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/CountrySeeder.php on line 8
+[18-Apr-2025 03:13:05 UTC] PHP Fatal error:  Uncaught Error: Class "Illuminate\Database\Seeder" not found in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php:7
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/database/seeders/AdminSeeder.php on line 7

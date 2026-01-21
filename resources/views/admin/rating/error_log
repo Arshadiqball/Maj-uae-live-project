@@ -1,0 +1,85 @@
+[19-Mar-2025 16:33:33 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[19-Mar-2025 16:33:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[25-Mar-2025 22:50:49 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[25-Mar-2025 22:50:49 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[25-Mar-2025 22:58:37 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[25-Mar-2025 22:58:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[26-Mar-2025 22:07:26 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[26-Mar-2025 22:07:26 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[26-Mar-2025 23:04:35 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[26-Mar-2025 23:04:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[27-Mar-2025 01:56:06 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[27-Mar-2025 01:56:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[29-Mar-2025 04:18:11 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[29-Mar-2025 04:18:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[29-Mar-2025 15:13:15 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[29-Mar-2025 15:13:15 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[01-Apr-2025 08:40:16 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[01-Apr-2025 08:40:16 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[05-Apr-2025 18:45:02 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[05-Apr-2025 18:45:02 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[06-Apr-2025 00:42:40 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[06-Apr-2025 00:42:40 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[06-Apr-2025 04:52:04 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[06-Apr-2025 04:52:04 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[06-Apr-2025 04:52:05 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[06-Apr-2025 04:52:05 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[08-Apr-2025 20:33:30 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[08-Apr-2025 20:33:30 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[17-Apr-2025 08:35:48 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[17-Apr-2025 08:35:48 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[17-Apr-2025 09:15:14 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[17-Apr-2025 09:15:14 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/list.blade.php on line 44
+[18-Apr-2025 03:02:32 UTC] PHP Warning:  Undefined variable $list in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40
+[18-Apr-2025 03:02:32 UTC] PHP Fatal error:  Uncaught Error: Call to a member function perPage() on null in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php:40
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/rating/reply.blade.php on line 40

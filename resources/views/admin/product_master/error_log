@@ -1,0 +1,48 @@
+[18-Mar-2025 15:06:10 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[18-Mar-2025 15:10:18 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[18-Mar-2025 15:10:18 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[26-Mar-2025 09:48:52 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[26-Mar-2025 09:48:52 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[26-Mar-2025 14:11:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[27-Mar-2025 16:00:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[28-Mar-2025 00:56:17 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[28-Mar-2025 00:56:17 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[01-Apr-2025 20:06:27 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[01-Apr-2025 20:06:27 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[03-Apr-2025 22:40:21 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[05-Apr-2025 10:49:51 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[05-Apr-2025 10:49:51 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[05-Apr-2025 19:38:00 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[06-Apr-2025 04:51:44 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[06-Apr-2025 04:51:44 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[06-Apr-2025 04:51:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[08-Apr-2025 17:32:22 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[08-Apr-2025 17:32:22 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[09-Apr-2025 04:28:51 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165
+[17-Apr-2025 05:40:38 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 44
+[17-Apr-2025 05:40:38 UTC] PHP Warning:  Undefined variable $active in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/create.blade.php on line 45
+[17-Apr-2025 16:53:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function url() in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php:165
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/admin/product_master/master_product_import.blade.php on line 165

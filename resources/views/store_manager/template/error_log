@@ -1,0 +1,56 @@
+[20-Mar-2025 08:43:08 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2
+[20-Mar-2025 08:43:30 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[26-Mar-2025 13:37:01 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[26-Mar-2025 15:23:24 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[26-Mar-2025 20:44:41 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2
+[31-Mar-2025 09:07:14 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2
+[03-Apr-2025 12:21:27 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2
+[03-Apr-2025 13:10:27 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[05-Apr-2025 11:28:59 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2
+[05-Apr-2025 19:37:49 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[06-Apr-2025 04:01:08 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2
+[07-Apr-2025 06:55:13 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[15-Apr-2025 18:45:31 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/layout.blade.php on line 2
+[15-Apr-2025 20:55:51 UTC] PHP Fatal error:  Uncaught Error: Class "Request" not found in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/store_manager/template/header_footer.blade.php on line 2

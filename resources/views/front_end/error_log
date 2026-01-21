@@ -1,0 +1,204 @@
+[21-Mar-2025 17:21:35 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[21-Mar-2025 17:21:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[22-Mar-2025 23:40:46 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[23-Mar-2025 00:21:48 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[23-Mar-2025 00:21:48 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[23-Mar-2025 00:21:48 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[23-Mar-2025 02:39:00 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[23-Mar-2025 02:39:00 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[23-Mar-2025 02:39:00 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[23-Mar-2025 06:33:23 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[23-Mar-2025 06:33:23 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[23-Mar-2025 06:33:23 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[23-Mar-2025 07:55:02 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[23-Mar-2025 07:55:02 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[23-Mar-2025 07:55:02 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[23-Mar-2025 08:35:25 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[23-Mar-2025 08:35:25 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[23-Mar-2025 08:35:25 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[23-Mar-2025 10:47:03 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[23-Mar-2025 23:00:33 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[23-Mar-2025 23:00:33 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[24-Mar-2025 20:46:57 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[24-Mar-2025 20:46:57 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[24-Mar-2025 20:46:57 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[24-Mar-2025 21:27:49 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[24-Mar-2025 21:27:49 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[24-Mar-2025 21:27:49 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[24-Mar-2025 21:51:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[24-Mar-2025 22:03:47 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[25-Mar-2025 01:52:59 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[25-Mar-2025 01:52:59 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[25-Mar-2025 01:52:59 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[25-Mar-2025 08:19:21 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[25-Mar-2025 08:19:21 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[25-Mar-2025 08:19:21 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[25-Mar-2025 16:41:29 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[25-Mar-2025 16:41:29 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[25-Mar-2025 16:41:29 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[25-Mar-2025 16:57:27 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[25-Mar-2025 16:57:27 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[25-Mar-2025 16:57:27 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[25-Mar-2025 17:08:18 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[25-Mar-2025 17:08:18 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[25-Mar-2025 17:08:18 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[25-Mar-2025 17:08:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[25-Mar-2025 17:23:35 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[25-Mar-2025 17:23:35 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[25-Mar-2025 18:33:07 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[25-Mar-2025 18:33:07 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[25-Mar-2025 20:22:54 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[25-Mar-2025 20:22:54 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[25-Mar-2025 20:22:54 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[25-Mar-2025 22:31:25 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[25-Mar-2025 22:52:03 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[25-Mar-2025 22:52:03 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[25-Mar-2025 22:52:03 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[25-Mar-2025 22:52:07 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[25-Mar-2025 22:52:07 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[25-Mar-2025 22:52:07 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[01-Apr-2025 09:01:36 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[01-Apr-2025 09:01:36 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[01-Apr-2025 09:01:39 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[01-Apr-2025 09:01:39 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[01-Apr-2025 09:01:39 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[01-Apr-2025 09:01:40 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[01-Apr-2025 09:01:40 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[01-Apr-2025 09:01:40 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[01-Apr-2025 09:01:44 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[01-Apr-2025 09:01:44 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[01-Apr-2025 09:01:44 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[01-Apr-2025 09:01:46 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[01-Apr-2025 09:01:46 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[01-Apr-2025 09:01:46 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[01-Apr-2025 09:01:53 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[01-Apr-2025 09:01:53 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[01-Apr-2025 09:01:53 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[01-Apr-2025 23:48:38 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[01-Apr-2025 23:48:39 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[03-Apr-2025 09:03:29 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[03-Apr-2025 09:47:29 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[03-Apr-2025 09:47:29 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[03-Apr-2025 11:49:14 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[03-Apr-2025 11:49:14 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[03-Apr-2025 11:49:14 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[03-Apr-2025 12:56:18 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[03-Apr-2025 12:56:18 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[03-Apr-2025 12:56:18 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[03-Apr-2025 15:12:01 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[03-Apr-2025 16:47:55 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[03-Apr-2025 16:47:55 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[03-Apr-2025 16:47:55 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[03-Apr-2025 17:00:24 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[03-Apr-2025 17:00:24 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[03-Apr-2025 17:00:24 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[04-Apr-2025 02:40:25 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[04-Apr-2025 02:40:25 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[04-Apr-2025 02:40:25 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[04-Apr-2025 03:31:31 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[04-Apr-2025 05:18:48 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[04-Apr-2025 05:18:48 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[04-Apr-2025 05:18:48 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[04-Apr-2025 06:52:37 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[04-Apr-2025 06:52:37 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[04-Apr-2025 11:07:18 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[04-Apr-2025 12:29:55 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[04-Apr-2025 12:29:55 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[04-Apr-2025 12:29:55 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[04-Apr-2025 15:35:43 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[04-Apr-2025 15:35:43 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[04-Apr-2025 15:35:43 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[04-Apr-2025 16:52:11 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[04-Apr-2025 16:52:11 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[04-Apr-2025 16:52:11 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[04-Apr-2025 17:44:43 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[04-Apr-2025 17:44:43 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[04-Apr-2025 17:44:43 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[14-Apr-2025 20:04:07 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[14-Apr-2025 20:04:07 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 126
+[14-Apr-2025 20:04:07 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/store_details.blade.php on line 127
+[14-Apr-2025 20:23:56 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[14-Apr-2025 20:23:56 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[14-Apr-2025 20:23:56 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111
+[14-Apr-2025 20:32:40 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[14-Apr-2025 20:32:40 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 27
+[14-Apr-2025 20:32:40 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/product_card.blade.php on line 28
+[14-Apr-2025 20:35:11 UTC] PHP Warning:  Undefined variable $products in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[14-Apr-2025 20:35:11 UTC] PHP Fatal error:  Uncaught Error: Call to a member function min() on null in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php:140
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/categories.blade.php on line 140
+[16-Apr-2025 05:49:04 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php:44
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdashboard.blade.php on line 44
+[16-Apr-2025 07:56:47 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[16-Apr-2025 07:56:47 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 36
+[16-Apr-2025 07:56:47 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/partials_store_product_grid.blade.php on line 37
+[16-Apr-2025 11:21:03 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[16-Apr-2025 11:21:03 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 110
+[16-Apr-2025 11:21:03 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/gifts.blade.php on line 111
+[16-Apr-2025 22:00:59 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function config() in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php:27
+Stack trace:
+#0 {main}
+  thrown in /home/dxbitprojects/public_html/maj/resources/views/front_end/orderdetails.blade.php on line 27
+[18-Apr-2025 10:26:57 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[18-Apr-2025 10:26:57 UTC] PHP Warning:  Undefined variable $loginUrl in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 110
+[18-Apr-2025 10:26:57 UTC] PHP Warning:  Undefined variable $userLoggedIn in /home/dxbitprojects/public_html/maj/resources/views/front_end/handmade.blade.php on line 111

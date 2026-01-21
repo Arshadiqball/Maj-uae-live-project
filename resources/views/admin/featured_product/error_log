@@ -1,0 +1,32 @@
+[20-Mar-2025 09:21:05 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[20-Mar-2025 09:21:05 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[20-Mar-2025 09:21:05 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[20-Mar-2025 09:21:05 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 04:16:48 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 04:16:48 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 04:16:48 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 04:16:48 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 05:23:40 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 05:23:40 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 05:23:40 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 05:23:40 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 13:37:09 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 13:37:09 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 13:37:09 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[26-Mar-2025 13:37:09 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[05-Apr-2025 16:18:39 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[05-Apr-2025 16:18:39 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[05-Apr-2025 16:18:39 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[05-Apr-2025 16:18:39 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[06-Apr-2025 22:51:14 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[06-Apr-2025 22:51:14 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[06-Apr-2025 22:51:14 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[06-Apr-2025 22:51:14 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[08-Apr-2025 19:22:59 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[08-Apr-2025 19:22:59 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[08-Apr-2025 19:22:59 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[08-Apr-2025 19:22:59 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[17-Apr-2025 15:22:42 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[17-Apr-2025 15:22:42 UTC] PHP Warning:  Attempt to read property "id" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[17-Apr-2025 15:22:42 UTC] PHP Warning:  Undefined variable $prod in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
+[17-Apr-2025 15:22:42 UTC] PHP Warning:  Attempt to read property "name" on null in /home/dxbitprojects/public_html/maj/resources/views/admin/featured_product/create.blade.php on line 53
